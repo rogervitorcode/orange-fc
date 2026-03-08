@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clube - Orange Futebol Clube</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { orange: { primary: '#f05137', dark: '#d9412a', light: '#f57d6b' } },
+                    fontFamily: { 'poppins': ['Poppins', 'sans-serif'], 'sans': ['Open Sans', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col font-sans">
+    <header class="sticky top-0 z-50 w-full shadow-md bg-white">
+        <div id="top-banner"
+            class="bg-[#f05137] w-full flex items-center justify-between px-4 md:px-8 lg:px-16 h-[60px] transition-all duration-300">
+            <div class="flex justify-start items-center">
+                <img src="logo-mecanica.png" alt="Laranja Mecânica" class="h-10 w-auto transition-all duration-300">
+            </div>
+            <div class="flex justify-end items-center space-x-3 md:space-x-4 text-white">
+                <a href="admin/login.html"
+                    class="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest bg-black/20 hover:bg-black/40 px-3 py-1.5 rounded-full transition-all border border-white/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="3">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    Admin
+                </a>
+                <div class="h-4 w-px bg-white/20 mx-2"></div>
+                <!-- Instagram -->
+                <a href="#" class="hover:text-black transition-colors" title="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <!-- YouTube -->
+                <a href="#" class="hover:text-black transition-colors" title="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.42a2.78 2.78 0 0 0-1.94 2C1 8.11 1 12 1 12s0 3.89.46 5.58a2.78 2.78 0 0 0 1.94 2c1.72.42 8.6.42 8.6.42s6.88 0 8.6-.42a2.78 2.78 0 0 0 1.94-2C23 15.89 23 12 23 12s0-3.89-.46-5.58z">
+                        </path>
+                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                    </svg>
+                </a>
+                <!-- LinkedIn -->
+                <a href="#" class="hover:text-black transition-colors" title="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="#" class="hover:text-black transition-colors" title="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="#" class="hover:text-black transition-colors" title="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div id="nav-bar"
+            class="bg-white w-full h-[80px] flex items-center justify-between px-4 md:px-8 lg:px-16 transition-all duration-300 relative">
+            <nav class="hidden md:flex flex-1 justify-end pr-20 lg:pr-28 space-x-6 lg:space-x-8">
+                <a href="clube.html" class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">CLUBE</a>
+                <a href="equipe.html" class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">EQUIPE</a>
+                <a href="localizacao.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">LOCALIZAÇÃO</a>
+            </nav>
+            <a href="index.html" id="logo-container"
+                class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 top-0 z-30 transition-all duration-300">
+                <div
+                    class="bg-white rounded-full p-1 shadow-md w-20 h-20 md:w-24 md:h-24 flex items-center justify-center">
+                    <img src="https://horizons-cdn.hostinger.com/c5d36ec6-ec48-44a6-93c1-8d8f105b7c59/f47785afae2ef1b4addd0e68f73cc727.png"
+                        alt="Logo" class="w-full h-full object-contain rounded-full">
+                </div>
+            </a>
+            <nav class="hidden md:flex flex-1 justify-start pl-20 lg:pl-28 space-x-6 lg:space-x-8">
+                <a href="estrutura.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">ESTRUTURA</a>
+                <a href="noticias.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">NOTÍCIAS</a>
+                <a href="contato.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">CONTATO</a>
+            </nav>
+            <div class="md:hidden flex-1 flex justify-end">
+                <button id="mobile-menu-btn" class="p-2 text-black hover:text-[#f05137]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-xl z-40">
+            <nav class="flex flex-col py-4 px-6 space-y-4">
+                <a href="clube.html" class="font-bold text-lg">CLUBE</a>
+                <a href="equipe.html" class="font-bold text-lg">EQUIPE</a>
+                <a href="localizacao.html" class="font-bold text-lg">LOCALIZAÇÃO</a>
+                <a href="estrutura.html" class="font-bold text-lg">ESTRUTURA</a>
+                <a href="noticias.html" class="font-bold text-lg">NOTÍCIAS</a>
+                <a href="contato.html" class="font-bold text-lg">CONTATO</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="h-[40vh] relative flex items-center justify-center text-white overflow-hidden">
+            <div class="absolute inset-0">
+                <img src="orangeestadio.jpeg" class="w-full h-full object-cover scale-110 blur-[1px]">
+                <div class="absolute inset-0 bg-gradient-to-tr from-orange-primary/20 to-orange-primary/85 z-10">
+                </div>
+                <!-- Premium Background with noise -->
+                <div class="absolute inset-0 opacity-10 mix-blend-overlay bg-[url('data:image/svg+xml,%3Csvg viewBox=\"
+                    0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cfilter id=\"noiseFilter\"%3E%3CfeTurbulence
+                    type=\"fractalNoise\" baseFrequency=\"0.65\" numOctaves=\"3\"
+                    stitchTiles=\"stitch\"/%3E%3C/filter%3E%3Crect width=\"100%25\" height=\"100%25\"
+                    filter=\"url(%23noiseFilter)\"/%3E%3C/svg%3E')] z-20"></div>
+            </div>
+
+            <div class="container mx-auto px-4 z-30 text-center reveal">
+                <h1
+                    class="text-6xl md:text-8xl font-black italic tracking-tighter uppercase leading-none mb-4 drop-shadow-2xl">
+                    Sobre o CLube</h1>
+                <span class="text-orange-primary font-black uppercase tracking-[0.3em] text-xs block">Excelência
+                    em
+                    cada detalhe</span>
+                <div class="w-16 h-1.5 bg-orange-primary mx-auto mt-6 rounded-full"></div>
+            </div>
+        </section>
+
+        <!-- Nossa História - Editorial Layout -->
+        <section class="bg-premium-light">
+
+            <!-- Section Header -->
+            <div class="container mx-auto px-4 pt-24 pb-4 text-center reveal">
+                <span class="text-orange-primary font-black uppercase tracking-[0.3em] text-xs block mb-4">Desde
+                    2020</span>
+                <h2 class="text-5xl md:text-7xl font-black text-slate-900 italic uppercase leading-none">Nossa <span
+                        class="text-orange-primary">História</span></h2>
+                <div class="w-16 h-1.5 bg-orange-primary mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <!-- Capítulo 1: O Início -->
+            <div class="container mx-auto px-4 py-20">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <!-- Image -->
+                    <div class="lg:w-1/2 reveal">
+                        <div class="relative">
+                            <div
+                                class="absolute -top-4 -left-4 w-full h-full border-2 border-orange-primary/30 rounded-3xl">
+                            </div>
+                            <img src="first.jpeg" alt="O Início" loading="lazy" decoding="async"
+                                class="w-full h-[420px] object-cover rounded-3xl shadow-lg relative z-10">
+                            <div
+                                class="absolute bottom-6 left-6 z-20 bg-orange-primary text-white px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest shadow-lg">
+                                2020</div>
+                        </div>
+                    </div>
+                    <!-- Text -->
+                    <div class="lg:w-1/2 reveal reveal-delay-2">
+                        <span
+                            class="text-orange-primary font-black uppercase tracking-widest text-xs block mb-3">Capítulo
+                            01</span>
+                        <h3 class="text-4xl md:text-5xl font-black text-slate-900 italic uppercase mb-6 leading-tight">O
+                            Início</h3>
+                        <div class="w-12 h-1 bg-orange-primary mb-8 rounded-full"></div>
+                        <p class="text-slate-600 text-lg leading-relaxed mb-6">A história do Orange Futebol Clube começa
+                            em 2020, não em um escritório, mas sob o sol da Praia de Boa Viagem. Movidos por um sonho
+                            compartilhado e por uma admiração profunda pela Seleção de 1974 da Holanda, os fundadores
+                            Rodrigo César, Júlio Pereira e Fred Melo decidiram trazer o conceito do "Futebol Total" para
+                            o Nordeste brasileiro.</p>
+                        <p class="text-slate-600 text-lg leading-relaxed">O que começou como um projeto experimental na
+                            areia rapidamente ganhou corpo e se mudou para as quadras do Belo Gol. Ali, a semente da
+                            nossa metodologia foi plantada.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="container mx-auto px-4">
+                <div class="border-t border-gray-200"></div>
+            </div>
+
+            <!-- Capítulo 2: A Consolidação -->
+            <div class="container mx-auto px-4 py-20">
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <!-- Image -->
+                    <div class="lg:w-1/2 reveal">
+                        <div class="relative">
+                            <div
+                                class="absolute -top-4 -right-4 w-full h-full border-2 border-orange-primary/30 rounded-3xl">
+                            </div>
+                            <img src="origem.jpeg" alt="A Consolidação" loading="lazy" decoding="async"
+                                class="w-full h-[420px] object-cover rounded-3xl shadow-lg relative z-10">
+                            <div
+                                class="absolute bottom-6 right-6 z-20 bg-slate-900 text-white px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest shadow-lg">
+                                2022–2024</div>
+                        </div>
+                    </div>
+                    <!-- Text -->
+                    <div class="lg:w-1/2 reveal reveal-delay-2">
+                        <span
+                            class="text-orange-primary font-black uppercase tracking-widest text-xs block mb-3">Capítulo
+                            02</span>
+                        <h3 class="text-4xl md:text-5xl font-black text-slate-900 italic uppercase mb-6 leading-tight">A
+                            Consolidação</h3>
+                        <div class="w-12 h-1 bg-orange-primary mb-8 rounded-full"></div>
+                        <p class="text-slate-600 text-lg leading-relaxed mb-6">O apelido "Laranja Mecânica" não tardou a
+                            surgir. À medida que os títulos chegavam, ficava claro que o Orange não era apenas mais um
+                            time — era uma engrenagem tática precisa e imparável. Na Arena Boa Viagem, construímos nossa
+                            primeira estrutura profissional e fixamos nossa identidade no futebol pernambucano.</p>
+                        <p class="text-slate-600 text-lg leading-relaxed">A abertura da unidade Arena Candeias marcou
+                            uma nova era de expansão, com infraestrutura de nível europeu e um modelo de formação que
+                            começou a atrair atenção nacional.</p>
+                        <!-- Stats Row -->
+                        <div class="flex gap-8 mt-10">
+                            <div>
+                                <span class="text-4xl font-black text-orange-primary block">20+</span>
+                                <span class="text-xs font-bold uppercase text-slate-400 tracking-wider">Tiulos
+                                    regionais</span>
+                            </div>
+                            <div>
+                                <span class="text-4xl font-black text-orange-primary block">2</span>
+                                <span class="text-xs font-bold uppercase text-slate-400 tracking-wider">Unidades</span>
+                            </div>
+                            <div>
+                                <span class="text-4xl font-black text-orange-primary block">100+</span>
+                                <span class="text-xs font-bold uppercase text-slate-400 tracking-wider">Atletas
+                                    Formados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="container mx-auto px-4">
+                <div class="border-t border-gray-200"></div>
+            </div>
+
+            <!-- Capítulo 3: Do Campo para o Mundo -->
+            <div class="container mx-auto px-4 py-20">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <!-- Image -->
+                    <div class="lg:w-1/2 reveal">
+                        <div class="relative">
+                            <div
+                                class="absolute -top-4 -left-4 w-full h-full border-2 border-orange-primary/30 rounded-3xl">
+                            </div>
+                            <img src="equipe.jpeg" alt="Do Campo para o Mundo" loading="lazy" decoding="async"
+                                class="w-full h-[420px] object-cover rounded-3xl shadow-lg relative z-10">
+                            <div
+                                class="absolute bottom-6 left-6 z-20 bg-orange-primary text-white px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest shadow-lg">
+                                Presente</div>
+                        </div>
+                    </div>
+                    <!-- Text -->
+                    <div class="lg:w-1/2 reveal reveal-delay-2">
+                        <span
+                            class="text-orange-primary font-black uppercase tracking-widest text-xs block mb-3">Capítulo
+                            03</span>
+                        <h3 class="text-4xl md:text-5xl font-black text-slate-900 italic uppercase mb-6 leading-tight">
+                            Do Campo Para o Mundo</h3>
+                        <div class="w-12 h-1 bg-orange-primary mb-8 rounded-full"></div>
+                        <p class="text-slate-600 text-lg leading-relaxed mb-6">Hoje, o Orange Futebol Clube vive sua
+                            fase mais ambiciosa. Estamos em plena reformulação para consolidar nossa transição para o
+                            Futebol de Campo. Com a chegada de novos profissionais de elite e uma estrutura
+                            administrativa de alto nível, deixamos de ser apenas um clube de formação para nos tornarmos
+                            uma equipe especializada em base, com foco total na excelência técnica e na projeção de
+                            atletas para o mercado profissional.
+
+                            Nossa história é escrita a cada drible, a cada gol e a cada jovem que transformamos em
+                            protagonista. O sonho que nasceu na areia de Boa Viagem hoje ganha os gramados, com os olhos
+                            postos no futuro do futebol mundial.</p>
+                        <div class="mt-10">
+                            <blockquote class="border-l-4 border-orange-primary pl-6 italic text-slate-500 text-base">
+                                "Não importa de onde você veio. Importa aonde o Orange pode te levar."</blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Nossa Missão - Dark accent -->
+    </main>
+
+    <section class="bg-orange-primary py-16">
+        <div class="container mx-auto px-4 text-center reveal">
+            <h2 class="text-3xl font-bold text-white mb-12 font-poppins tracking-wide">NOSSOS PARCEIROS
+            </h2>
+            <div id="sponsors-grid" class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 py-12 text-center text-gray-500 border-t border-gray-800 font-sans">
+        <div class="container mx-auto px-4">
+            <p class="text-sm">&copy; 2026 Orange Futebol Clube. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

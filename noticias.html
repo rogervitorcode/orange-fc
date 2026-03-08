@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias - Orange Futebol Clube</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        orange: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f05137',
+                            600: '#d9412a',
+                            700: '#b8321f',
+                            800: '#94291c',
+                            900: '#7a241a',
+                            primary: '#f05137',
+                            dark: '#d9412a',
+                            light: '#f57d6b',
+                        }
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'sans': ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col font-sans">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 w-full shadow-md transition-all duration-300">
+        <!-- Top Banner -->
+        <div id="top-banner"
+            class="bg-[#f05137] w-full flex items-center justify-between px-4 md:px-8 lg:px-16 transition-all duration-300 h-[60px]">
+            <div class="flex justify-start items-center">
+                <img src="logo-mecanica.png" alt="Laranja Mecânica" class="h-10 w-auto transition-all duration-300">
+            </div>
+            <div class="flex justify-end items-center space-x-3 md:space-x-4 text-white">
+                <!-- Social Icons -->
+                <!-- Instagram -->
+                <a href="#" class="hover:text-black transition-colors" title="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <!-- YouTube -->
+                <a href="#" class="hover:text-black transition-colors" title="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.42a2.78 2.78 0 0 0-1.94 2C1 8.11 1 12 1 12s0 3.89.46 5.58a2.78 2.78 0 0 0 1.94 2c1.72.42 8.6.42 8.6.42s6.88 0 8.6-.42a2.78 2.78 0 0 0 1.94-2C23 15.89 23 12 23 12s0-3.89-.46-5.58z">
+                        </path>
+                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                    </svg>
+                </a>
+                <!-- LinkedIn -->
+                <a href="#" class="hover:text-black transition-colors" title="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="#" class="hover:text-black transition-colors" title="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="#" class="hover:text-black transition-colors" title="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+        <div id="nav-bar"
+            class="bg-white w-full relative flex items-center justify-between px-4 md:px-8 lg:px-16 transition-all duration-300 h-[80px]">
+            <!-- Left Navigation -->
+            <nav class="hidden md:flex flex-1 justify-end pr-20 lg:pr-28 space-x-6 lg:space-x-8">
+                <a href="clube.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137] transition-colors duration-200 relative py-2">CLUBE</a>
+                <a href="equipe.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137] transition-colors duration-200 relative py-2">EQUIPE</a>
+                <a href="localizacao.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137] transition-colors duration-200 relative py-2">LOCALIZAÇÃO</a>
+            </nav>
+
+            <!-- Center Logo -->
+            <a href="index.html" id="logo-container"
+                class="absolute left-1/2 z-30 group transition-all duration-300 ease-in-out top-0 -translate-x-1/2 -translate-y-1/2">
+                <div
+                    class="bg-white rounded-full p-1 shadow-md group-hover:scale-105 transition-all duration-300 flex items-center justify-center w-20 h-20 md:w-24 h-24">
+                    <img src="https://horizons-cdn.hostinger.com/c5d36ec6-ec48-44a6-93c1-8d8f105b7c59/f47785afae2ef1b4addd0e68f73cc727.png"
+                        alt="Orange Futebol Clube Logo" class="w-full h-full object-contain rounded-full">
+                </div>
+            </a>
+
+            <!-- Right Navigation -->
+            <nav class="hidden md:flex flex-1 justify-start pl-20 lg:pl-28 space-x-6 lg:space-x-8">
+                <a href="estrutura.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137] transition-colors duration-200 relative py-2">ESTRUTURA</a>
+                <a href="noticias.html"
+                    class="font-bold text-sm tracking-wide text-[#f05137] transition-colors duration-200 relative py-2 underline underline-offset-4">NOTÍCIAS</a>
+                <a href="contato.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137] transition-colors duration-200 relative py-2">CONTATO</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex-1 flex justify-end">
+                <button id="mobile-menu-btn" class="p-2 text-black hover:text-[#f05137] transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 overflow-hidden absolute w-full left-0 top-full shadow-xl z-40">
+            <nav class="flex flex-col py-4 px-6 space-y-4">
+                <a href="clube.html"
+                    class="font-bold text-lg tracking-wide text-black hover:text-[#f05137] transition-colors">CLUBE</a>
+                <a href="equipe.html"
+                    class="font-bold text-lg tracking-wide text-black hover:text-[#f05137] transition-colors">EQUIPE</a>
+                <a href="localizacao.html"
+                    class="font-bold text-lg tracking-wide text-black hover:text-[#f05137] transition-colors">LOCALIZAÇÃO</a>
+                <a href="estrutura.html"
+                    class="font-bold text-lg tracking-wide text-black hover:text-[#f05137] transition-colors">ESTRUTURA</a>
+                <a href="noticias.html"
+                    class="font-bold text-lg tracking-wide text-[#f05137] transition-colors">NOTÍCIAS</a>
+                <a href="contato.html"
+                    class="font-bold text-lg tracking-wide text-black hover:text-[#f05137] transition-colors">CONTATO</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow bg-premium-light pb-24">
+        <!-- Hero Section -->
+        <div class="container mx-auto px-4 pt-20 pb-12 text-center reveal">
+            <img src="Logo - Orange TV (2025) - Editado.png" alt="Orange TV"
+                class="h-20 md:h-28 mx-auto mb-6 drop-shadow-xl reveal-delay-1">
+            <h2 class="text-5xl md:text-7xl font-black text-slate-900 italic uppercase leading-tight">Notícias do <span
+                    class="text-orange-primary">Clube</span></h2>
+            <div class="w-24 h-2 bg-orange-primary mx-auto mt-8 rounded-full"></div>
+        </div>
+        <!-- Hegemonic News Carousel -->
+        <section class="mb-16 reveal">
+            <div id="news-carousel" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list" id="featured-news-list">
+                        <!-- Loaded via JS -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="news-section-title reveal">
+                <h2>O que acontece no clube</h2>
+                <div class="accent-line"></div>
+            </div>
+
+            <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News cards will be rendered here by JS -->
+            </div>
+        </div>
+    </main>
+
+    <section class="bg-orange-primary py-16">
+        <div class="container mx-auto px-4 text-center reveal">
+            <h2 class="text-3xl font-bold text-white mb-12 font-poppins tracking-wide">NOSSOS PARCEIROS</h2>
+            <div id="sponsors-grid" class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto"></div>
+        </div>
+    </section>
+    <footer class="bg-gray-900 py-12 text-center text-gray-500 border-t border-gray-800 font-sans">
+        <div class="container mx-auto px-4">
+            <p class="text-sm">&copy; 2026 Orange Futebol Clube. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

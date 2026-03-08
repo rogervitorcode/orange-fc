@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Orange Futebol Clube</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { orange: { primary: '#f05137', dark: '#d9412a', light: '#f57d6b' } },
+                    fontFamily: { 'poppins': ['Poppins', 'sans-serif'], 'sans': ['Open Sans', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col font-sans">
+    <header class="sticky top-0 z-50 w-full shadow-md bg-white">
+        <div id="top-banner"
+            class="bg-[#f05137] w-full flex items-center justify-between px-4 md:px-8 lg:px-16 h-[60px] transition-all duration-300">
+            <div class="flex justify-start items-center">
+                <img src="logo-mecanica.png" alt="Laranja Mecânica" class="h-10 w-auto transition-all duration-300">
+            </div>
+            <div class="flex justify-end items-center space-x-3 md:space-x-4 text-white">
+                <a href="admin/login.html"
+                    class="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest bg-black/20 hover:bg-black/40 px-3 py-1.5 rounded-full transition-all border border-white/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="3">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    Admin
+                </a>
+                <div class="h-4 w-px bg-white/20 mx-2"></div>
+                <!-- Instagram -->
+                <a href="#" class="hover:text-black transition-colors" title="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <!-- YouTube -->
+                <a href="#" class="hover:text-black transition-colors" title="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.42a2.78 2.78 0 0 0-1.94 2C1 8.11 1 12 1 12s0 3.89.46 5.58a2.78 2.78 0 0 0 1.94 2c1.72.42 8.6.42 8.6.42s6.88 0 8.6-.42a2.78 2.78 0 0 0 1.94-2C23 15.89 23 12 23 12s0-3.89-.46-5.58z">
+                        </path>
+                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                    </svg>
+                </a>
+                <!-- LinkedIn -->
+                <a href="#" class="hover:text-black transition-colors" title="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="#" class="hover:text-black transition-colors" title="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="#" class="hover:text-black transition-colors" title="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div id="nav-bar"
+            class="bg-white w-full h-[80px] flex items-center justify-between px-4 md:px-8 lg:px-16 transition-all duration-300 relative">
+            <nav class="hidden md:flex flex-1 justify-end pr-20 lg:pr-28 space-x-6 lg:space-x-8">
+                <a href="clube.html" class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">CLUBE</a>
+                <a href="equipe.html" class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">EQUIPE</a>
+                <a href="localizacao.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">LOCALIZAÇÃO</a>
+            </nav>
+            <a href="index.html" id="logo-container"
+                class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 top-0 z-30 transition-all duration-300">
+                <div
+                    class="bg-white rounded-full p-1 shadow-md w-20 h-20 md:w-24 md:h-24 flex items-center justify-center">
+                    <img src="https://horizons-cdn.hostinger.com/c5d36ec6-ec48-44a6-93c1-8d8f105b7c59/f47785afae2ef1b4addd0e68f73cc727.png"
+                        alt="Logo" class="w-full h-full object-contain rounded-full">
+                </div>
+            </a>
+            <nav class="hidden md:flex flex-1 justify-start pl-20 lg:pl-28 space-x-6 lg:space-x-8">
+                <a href="estrutura.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">ESTRUTURA</a>
+                <a href="noticias.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">NOTÍCIAS</a>
+                <a href="contato.html"
+                    class="font-bold text-sm tracking-wide text-black hover:text-[#f05137]">CONTATO</a>
+            </nav>
+            <div class="md:hidden flex-1 flex justify-end">
+                <button id="mobile-menu-btn" class="p-2 text-black hover:text-[#f05137]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-xl z-40">
+            <nav class="flex flex-col py-4 px-6 space-y-4">
+                <a href="clube.html" class="font-bold text-lg">CLUBE</a>
+                <a href="equipe.html" class="font-bold text-lg">EQUIPE</a>
+                <a href="localizacao.html" class="font-bold text-lg">LOCALIZAÇÃO</a>
+                <a href="estrutura.html" class="font-bold text-lg">ESTRUTURA</a>
+                <a href="noticias.html" class="font-bold text-lg">NOTÍCIAS</a>
+                <a href="contato.html" class="font-bold text-lg">CONTATO</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-32 pb-24 px-4 bg-premium-light relative overflow-hidden">
+        <!-- Abstract Background Orbs -->
+        <div
+            class="absolute top-0 left-0 w-96 h-96 bg-orange-primary/10 rounded-full blur-[100px] -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-orange-primary/5 rounded-full blur-[100px] translate-x-1/2 translate-y-1/2">
+        </div>
+
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <!-- Header Section -->
+            <div class="text-center mb-20 reveal">
+                <div
+                    class="inline-block px-4 py-1.5 mb-6 rounded-full bg-orange-primary/10 border border-orange-primary/20">
+                    <span class="text-orange-primary text-xs font-black uppercase tracking-[0.3em]">Canais de
+                        Atendimento</span>
+                </div>
+                <h1
+                    class="text-5xl md:text-8xl font-black text-slate-900 mb-8 font-poppins italic tracking-tighter leading-none">
+                    VAMOS <span class="text-orange-primary">CONVERSAR?</span>
+                </h1>
+                <p class="text-xl text-slate-500 max-w-2xl mx-auto font-medium">
+                    Escolha a melhor forma de se conectar com o Orange FC. Estamos prontos para receber você em nossas
+                    unidades.
+                </p>
+            </div>
+
+            <!-- Primary Contact Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
+                <!-- WhatsApp Card -->
+                <div
+                    class="group relative bg-white rounded-[40px] p-10 shadow-2xl shadow-orange-500/5 border border-slate-100 reveal reveal-delay-1 overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-green-500/5 rounded-full blur-3xl group-hover:bg-green-500/10 transition-colors">
+                    </div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-green-500 rounded-3xl flex items-center justify-center mb-8 shadow-lg shadow-green-500/20 transform group-hover:rotate-6 transition-transform">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-4 font-poppins uppercase leading-none">
+                            WhatsApp<br><span class="text-green-500">Imediato</span></h3>
+                        <p class="text-slate-500 mb-8 font-medium">Fale diretamente com nossa secretaria para matrículas
+                            e suporte rápido.</p>
+                        <a href="https://wa.me/5581998620365?text=Ol%C3%A1!!%20Vim%20do%20site%20da%20Orange%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es"
+                            class="inline-flex items-center gap-4 bg-green-500 text-white px-8 py-5 rounded-2xl font-black uppercase tracking-widest hover:bg-green-600 transition-all shadow-xl shadow-green-500/20 group-hover:-translate-y-1">
+                            Abrir Chat
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Units / Maps Card -->
+                <div
+                    class="group bg-white rounded-[40px] p-10 shadow-2xl shadow-orange-500/5 border border-slate-100 reveal reveal-delay-2 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-16 h-16 bg-orange-primary rounded-3xl flex items-center justify-center mb-8 shadow-lg shadow-orange-500/20 transform group-hover:rotate-6 transition-transform">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-4 font-poppins uppercase leading-none">Visite
+                            Nossas<br><span class="text-orange-primary">Unidades</span></h3>
+                        <div class="space-y-6 pt-4">
+                            <div
+                                class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 group-hover:border-orange-primary/20 transition-colors">
+                                <div class="font-black text-orange-primary">01</div>
+                                <div>
+                                    <h4 class="font-extrabold text-slate-900 uppercase text-xs tracking-wider mb-1">
+                                        Arena
+                                        Candeias</h4>
+                                    <p class="text-slate-500 text-sm">R. Cel. Kleber de Andrade, 1009</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 group-hover:border-orange-primary/20 transition-colors">
+                                <div class="font-black text-orange-primary">02</div>
+                                <div>
+                                    <h4 class="font-extrabold text-slate-900 uppercase text-xs tracking-wider mb-1">
+                                        Unidade Boa Viagem</h4>
+                                    <p class="text-slate-500 text-sm">R. José da Silva Lucena, 400</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Channels Card -->
+                <div
+                    class="group relative bg-white rounded-[40px] p-10 shadow-2xl shadow-orange-500/5 border border-slate-100 reveal reveal-delay-3 flex flex-col justify-between overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-orange-primary/5 rounded-full blur-3xl group-hover:bg-orange-primary/10 transition-colors">
+                    </div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-slate-100 rounded-3xl flex items-center justify-center mb-8 border border-slate-200 transform group-hover:rotate-6 transition-transform">
+                            <svg class="w-8 h-8 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-4 font-poppins uppercase leading-none">
+                            Canais<br><span class="text-orange-primary">Oficiais</span></h3>
+                        <div class="space-y-6 pt-4">
+                            <a href="mailto:contato@orangefc.com.br"
+                                class="flex items-center gap-4 text-slate-600 hover:text-orange-primary transition-colors">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center border border-slate-100 transition-colors group-hover:bg-orange-primary/5">
+                                    <svg class="w-5 h-5 text-orange-primary" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <span class="font-bold text-sm">contato@orangefc.com.br</span>
+                            </a>
+                            <a href="tel:558133334444"
+                                class="flex items-center gap-4 text-slate-600 hover:text-orange-primary transition-colors">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center border border-slate-100 transition-colors group-hover:bg-orange-primary/5">
+                                    <svg class="w-5 h-5 text-orange-primary" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <span class="font-bold text-sm">(81) 3333-4444</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Placeholder / Image -->
+
+    </main>
+
+    <footer class="bg-gray-900 py-12 text-center text-gray-500 border-t border-gray-800 font-sans">
+        <div class="container mx-auto px-4">
+            <p class="text-sm">&copy; 2026 Orange Futebol Clube. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('contact-form').onsubmit = (e) => {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso!');
+            e.target.reset();
+        };
+    </script>
+</body>
+
+</html>
